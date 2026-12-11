@@ -1,0 +1,17 @@
+node_modules/
+data/words.json
+data/progress.json
+data/backups/
+data/source.xlsx
+*.tmp
+.claude/
+data/server.log*
+data/server.pid
+# development files: kept on the owner's machine only (see DEV.md)
+PLAN.md
+DEV.md
+docs/
+tests/
+scripts/import_xlsx.py
+scripts/export-seed.js
+.dev-history.bundle
